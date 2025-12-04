@@ -61,7 +61,7 @@ nav a.active {
 /* Layout */
 main {
   max-width: 960px;
-  margin: 0 auto;
+  margin: 1rem auto; /* added top margin for spacing */
   padding: 1rem;
 }
 
